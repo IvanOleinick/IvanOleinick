@@ -4,13 +4,9 @@
 
 I build React interfaces and Node.js APIs with TypeScript. I'm looking for a junior role in full-stack, frontend or backend development.
 
-<p align="center">
-  <a href="https://account-management-ivan.onrender.com/"><img width="264" src="assets/account-management.png" alt="Try the Account Management demo built with React and Node.js"></a>
-  <a href="https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md"><img width="264" src="assets/pet-care.png" alt="Read about my work with Express and AWS on the Pet Care team project"></a>
-  <a href="https://ivanoleinick.github.io/weather/"><img width="264" src="assets/weather.png" alt="Open the Weather App demo built with React and TypeScript"></a>
-</p>
-
 ## [Pet Care & Boarding Platform](https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md)
+
+<a href="https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md"><img width="480" src="assets/pet-care.png" alt="Read about my work with Express and AWS on the Pet Care team project"></a>
 
 **Team project · Backend Developer · July–August 2026**
 
@@ -26,6 +22,8 @@ Our team built a platform for pet owners to book stays and for hotel staff to ma
 
 ### [Account Management App](https://github.com/IvanOleinick/accounting-monorepo)
 
+<a href="https://account-management-ivan.onrender.com/"><img width="480" src="assets/account-management.png" alt="Try the Account Management demo built with React and Node.js"></a>
+
 **React · TypeScript · Redux Toolkit · Express · MongoDB**
 
 [Open the live demo](https://account-management-ivan.onrender.com/) and select **Try demo** to edit a sample profile. Each browser gets its own profile for 30 minutes. The server may take a minute to wake up.
@@ -33,6 +31,8 @@ Our team built a platform for pet owners to book stays and for hotel staff to ma
 I replaced browser-stored login credentials with server-side sessions and connected form validation to API responses. With AI assistance, I added [68 Jest tests](https://github.com/IvanOleinick/accounting-monorepo/tree/main/backend/qa) and [45 HTTP checks](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/live.mjs) against a temporary MongoDB database.
 
 ### [Weather App](https://github.com/IvanOleinick/weather)
+
+<a href="https://ivanoleinick.github.io/weather/"><img width="480" src="assets/weather.png" alt="Open the Weather App demo built with React and TypeScript"></a>
 
 **React · TypeScript · RTK Query · Open-Meteo**
 
