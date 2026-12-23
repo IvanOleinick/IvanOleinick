@@ -28,7 +28,9 @@ Our team built a platform for pet owners to book stays and for hotel staff to ma
 
 **React · TypeScript · Redux Toolkit · Express · MongoDB**
 
-I replaced browser-stored login credentials with server-side sessions and connected form validation to API responses. With AI assistance, I added [52 Jest tests](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/guards.test.js) and [45 HTTP checks](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/live.mjs) against a temporary MongoDB database.
+[Open the live demo](https://account-management-ivan.onrender.com/) and select **Try demo** to edit a sample profile. Each browser gets its own profile for 30 minutes. The server may take a minute to wake up.
+
+I replaced browser-stored login credentials with server-side sessions and connected form validation to API responses. With AI assistance, I added [68 Jest tests](https://github.com/IvanOleinick/accounting-monorepo/tree/main/backend/qa) and [45 HTTP checks](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/live.mjs) against a temporary MongoDB database.
 
 ### [Weather App](https://github.com/IvanOleinick/weather)
 
