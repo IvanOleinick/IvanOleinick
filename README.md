@@ -4,6 +4,12 @@
 
 I build React interfaces and Node.js APIs with TypeScript. I'm looking for a junior role in full-stack, frontend or backend development.
 
+<p align="center">
+  <a href="https://account-management-ivan.onrender.com/"><img width="264" src="assets/account-management.png" alt="Try the Account Management demo built with React and Node.js"></a>
+  <a href="https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md"><img width="264" src="assets/pet-care.png" alt="Read about my work with Express and AWS on the Pet Care team project"></a>
+  <a href="https://ivanoleinick.github.io/weather/"><img width="264" src="assets/weather.png" alt="Open the Weather App demo built with React and TypeScript"></a>
+</p>
+
 ## [Pet Care & Boarding Platform](https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md)
 
 **Team project · Backend Developer · July–August 2026**
@@ -17,12 +23,6 @@ Our team built a platform for pet owners to book stays and for hotel staff to ma
 [Read my case study](https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md) · The team repository is private.
 
 ## Public projects
-
-<p>
-  <a href="https://github.com/IvanOleinick/accounting-monorepo"><img width="26%" src="assets/sign-in.jpg" alt="Account Management sign-in form"></a>
-  <a href="https://github.com/IvanOleinick/accounting-monorepo"><img width="26%" src="assets/edit-profile.jpg" alt="Editing a profile in Account Management"></a>
-  <a href="https://github.com/IvanOleinick/weather"><img width="44%" src="assets/city-weather.jpg" alt="City Weather showing local conditions in Tel Aviv"></a>
-</p>
 
 ### [Account Management App](https://github.com/IvanOleinick/accounting-monorepo)
 
