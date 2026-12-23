@@ -36,4 +36,6 @@ I replaced browser-stored login credentials with server-side sessions and connec
 
 **React · TypeScript · RTK Query · Open-Meteo**
 
+[Open the live demo](https://ivanoleinick.github.io/weather/) and search for a city to see the current weather and local sunset time.
+
 I built a responsive city search that caches results, refreshes them when the tab regains focus and shows sunset in the selected city's time zone. [The tests](https://github.com/IvanOleinick/weather/blob/main/tests/weather.test.mjs) cover network errors, cache reuse and polar nights.
