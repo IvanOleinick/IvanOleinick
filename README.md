@@ -1,0 +1,37 @@
+# Ivan Oleynik
+
+**Full Stack Developer** · Israel · [LinkedIn](https://www.linkedin.com/in/ivan-oleynik-407514456/)
+
+I build React interfaces and Node.js APIs with TypeScript. I'm looking for a junior role in full-stack, frontend or backend development.
+
+## [Pet Care & Boarding Platform](https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md)
+
+**Team project · Backend Developer · July–August 2026**
+
+Our team built a platform for pet owners to book stays and for hotel staff to manage daily care. I worked primarily on the Express gateway connecting the React app to Java services on AWS Lambda.
+
+- **Bookings** — I connected the React calendar to the API and extended the Java cancellation logic. A failed booking request keeps the owner's draft ready to edit.
+- **Access control** — I implemented six care-task endpoints and restricted each owner's history to completed tasks for their own bookings.
+- **Delivery** — I documented 34 API operations with OpenAPI and Swagger UI. I used GitHub Actions to test the gateway and deploy it to Amazon ECS on Fargate.
+
+[Read my case study](https://github.com/IvanOleinick/IvanOleinick/blob/main/PetCare_Case_Study.md) · The team repository is private.
+
+## Public projects
+
+<p>
+  <a href="https://github.com/IvanOleinick/accounting-monorepo"><img width="26%" src="assets/sign-in.jpg" alt="Account Management sign-in form"></a>
+  <a href="https://github.com/IvanOleinick/accounting-monorepo"><img width="26%" src="assets/edit-profile.jpg" alt="Editing a profile in Account Management"></a>
+  <a href="https://github.com/IvanOleinick/weather"><img width="44%" src="assets/city-weather.jpg" alt="City Weather showing local conditions in Tel Aviv"></a>
+</p>
+
+### [Account Management App](https://github.com/IvanOleinick/accounting-monorepo)
+
+**React · TypeScript · Redux Toolkit · Express · MongoDB**
+
+I replaced browser-stored login credentials with server-side sessions and connected form validation to API responses. With AI assistance, I added [52 Jest tests](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/guards.test.js) and [45 HTTP checks](https://github.com/IvanOleinick/accounting-monorepo/blob/main/backend/qa/live.mjs) against a temporary MongoDB database.
+
+### [Weather App](https://github.com/IvanOleinick/weather)
+
+**React · TypeScript · RTK Query · Open-Meteo**
+
+I built a responsive city search that caches results, refreshes them when the tab regains focus and shows sunset in the selected city's time zone. [The tests](https://github.com/IvanOleinick/weather/blob/main/tests/weather.test.mjs) cover network errors, cache reuse and polar nights.
